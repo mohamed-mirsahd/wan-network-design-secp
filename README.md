@@ -1,4 +1,3 @@
-# wan-network-design-secp
 # WAN Network Design for SECP
 
 ## Overview
